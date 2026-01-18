@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MotorsSooq Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="https://motorssooq.com/en" target="_blank" rel="noreferrer">
+        <img src="assets/logo.png" alt="MotorsSooq" class="logo" />
+        <div class="brandText">
+          <div class="brandName">MotorsSooq</div>
+          <div class="brandSub">المساعد الذكي</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a class="navBtn" href="https://motorssooq.com/en" target="_blank" rel="noreferrer">الرئيسية</a>
+        <a class="navBtn" href="https://motorssooq.com/en/auth/sign-in" target="_blank" rel="noreferrer">تسجيل الدخول</a>
+        <a class="navBtn ghost" href="https://motorssooq.com/en" target="_blank" rel="noreferrer">فتح MotorsSooq</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <div class="cardHead">
+        <div class="statusDot" aria-hidden="true"></div>
+        <div class="cardTitle">اسأل عن سيارة، سعر، مواصفات، أو إعلان…</div>
+        <div class="spacer"></div>
+        <button id="clearBtn" class="tinyBtn" type="button">مسح</button>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <div class="composer">
+        <textarea id="input" class="input" rows="1" placeholder="اكتب سؤالك…"></textarea>
+        <button id="sendBtn" class="send" type="button">إرسال</button>
+      </div>
+
+      <div class="hint">
+        <span class="kbd">Enter</span> للإرسال • <span class="kbd">Shift</span>+<span class="kbd">Enter</span> لسطر جديد
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footLeft">© MotorsSooq</div>
+      <div class="footRight">هذا Widget قابل للتضمين داخل الموقع</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
